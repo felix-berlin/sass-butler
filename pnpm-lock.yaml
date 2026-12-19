@@ -210,11 +210,11 @@ importers:
         specifier: ^4.0.9
         version: 4.0.9(postcss@8.5.35)
       sass:
-        specifier: 1.109.0
-        version: 1.109.0
+        specifier: 2.2.0
+        version: 2.2.0
       sass-true:
         specifier: ^10.1.0
-        version: 10.1.0(sass@1.109.0)
+        version: 10.1.0(sass@2.2.0)
       sassdoc:
         specifier: ^2.7.4
         version: 2.7.4
@@ -241,7 +241,7 @@ importers:
         version: 8.1.3(stylelint@17.16.0(supports-color@10.2.2))
       vitest:
         specifier: ^5.0.3
-        version: 5.1.2(@types/node@26.6.4)(vite@8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@1.109.0))
+        version: 5.1.2(@types/node@26.6.4)(vite@8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@2.2.0))
 
 packages:
 
@@ -2697,8 +2697,8 @@ packages:
       sass-embedded:
         optional: true
 
-  sass@1.109.0:
-    resolution: {integrity: sha512-tjCm9Z8mutJQqosjpjrupwdUNo47XyH7l4oqvURS/Gyz1WlBeEV+Jo0ZOyhlIZrmFi+2Zz196Sa/bkX8l1lPRw==}
+  sass@2.2.0:
+    resolution: {integrity: sha512-+siJGE7GCLFbsU2n1E0QsqE0qwCqDRFTkCV12yfjTvHGT5i/n5GRYQia+IdbSQgKmAi6kxiZbd9ePPKqPA2RkA==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -2783,10 +2783,6 @@ packages:
   source-map-js@1.2.2:
     resolution: {integrity: sha512-KGj/8Y43x35aZVDtt+J4mK1hoLGHULMYfSkODJNQjNDC3oW1PqPoxMwo0pLUsWM/UEGzON/NxeHywEfNXNP3Vw==}
     engines: {node: '>=0.10.0'}
-
-  source-map-js@1.2.4:
-    resolution: {integrity: sha512-J7ZjMvHd9O1fcT/5V09QWaaSl2BbWx3F6O08spde82Namf9UB0GxRVIPiNbVsdKkoizHiSpTodo3vp2bAy91MA==}
-    engines: {node: '>=6.0.0'}
 
   source-map-js@1.3.0:
     resolution: {integrity: sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q==}
@@ -3888,14 +3884,14 @@ snapshots:
     dependencies:
       '@types/node': 26.6.4
 
-  '@vitest/mocker@5.1.2(vite@8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@1.109.0))':
+  '@vitest/mocker@5.1.2(vite@8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@2.2.0))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
       '@vitest/spy': 5.1.2
       estree-walker: 3.0.3
       magic-string: 1.4.5
     optionalDependencies:
-      vite: 8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@1.109.0)
+      vite: 8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@2.2.0)
 
   '@vitest/spy@5.1.2': {}
 
@@ -5645,20 +5641,20 @@ snapshots:
       through2: 2.0.5
       which: 1.3.1
 
-  sass-true@10.1.0(sass@1.109.0):
+  sass-true@10.1.0(sass@2.2.0):
     dependencies:
       '@prettier/sync': 0.6.1(prettier@3.9.9)
       jest-diff: 30.5.2
       postcss: 8.5.35
       prettier: 3.9.9
     optionalDependencies:
-      sass: 1.109.0
+      sass: 2.2.0
 
-  sass@1.109.0:
+  sass@2.2.0:
     dependencies:
       chokidar: 5.0.0
       immutable: 5.1.9
-      source-map-js: 1.2.4
+      source-map-js: 1.3.0
     optionalDependencies:
       '@parcel/watcher': 2.6.0
 
@@ -5800,8 +5796,6 @@ snapshots:
       is-fullwidth-code-point: 3.0.0
 
   source-map-js@1.2.2: {}
-
-  source-map-js@1.2.4: {}
 
   source-map-js@1.3.0: {}
 
@@ -6236,7 +6230,7 @@ snapshots:
       remove-trailing-separator: 1.1.0
       replace-ext: 1.0.1
 
-  vite@8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@1.109.0):
+  vite@8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@2.2.0):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -6247,12 +6241,12 @@ snapshots:
       '@types/node': 26.6.4
       fsevents: 2.3.3
       jiti: 2.6.1
-      sass: 1.109.0
+      sass: 2.2.0
 
-  vitest@5.1.2(@types/node@26.6.4)(vite@8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@1.109.0)):
+  vitest@5.1.2(@types/node@26.6.4)(vite@8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@2.2.0)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.2(vite@8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@1.109.0))
+      '@vitest/mocker': 5.1.2(vite@8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@2.2.0))
       chai: 6.3.0
       es-module-lexer: 2.3.2
       expect-type: 1.4.0
@@ -6263,7 +6257,7 @@ snapshots:
       tinybench: 6.2.4
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      vite: 8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@1.109.0)
+      vite: 8.3.2(@types/node@26.6.4)(jiti@2.6.1)(sass@2.2.0)
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.4
